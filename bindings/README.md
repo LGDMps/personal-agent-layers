@@ -36,4 +36,5 @@
 
 ## 3. 现有参考实现
 
-- [`tobs-pal-bots.md`](tobs-pal-bots.md)：基于 Tobs（PersonaBot 插件层）的参考实现案例。
+- [`tobs-pal-bots.md`](tobs-pal-bots.md)：基于 Tobs（PersonaBot 插件层）的绑定说明；完整模板与 `pal-ops-tobs` Skill 见子模块 [`Tobs-PAL-Bots/`](../Tobs-PAL-Bots/README.md)。
+- [`ds-bot-pal-bots.md`](ds-bot-pal-bots.md)：基于 DS-Bot（`v0.4.2+`）的绑定说明；完整模板与 `pal-ops-dsbot` Skill 见子模块 [`DS-Bot-PAL-Bots/`](../DS-Bot-PAL-Bots/README.md)。

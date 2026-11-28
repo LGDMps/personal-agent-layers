@@ -19,6 +19,8 @@
 - **日期**：`<YYYY-MM-DD HH:mm>`
 - **Execution-Tier**：`L3-Standard` <!-- L3-Standard | L3-Heavy -->
 - **Heavy-Approval**：`NONE` <!-- L3-Heavy 时必须内联 L1 书面批准摘要 -->
+- **Eco-Delegate**：`DENY` <!-- 可选：ALLOW | DENY（是否允许主责 L3 将纯机械子步骤委托给执行层内部本地组件） -->
+- **Report-Path**：`.pal/L3/tasks/<TASK-ID>/<SLICE_ID>-attempt-<n>-report.md` <!-- 若使用项目侧 .pal/ 工作区，写明 L3 报告落盘路径 -->
 - **审校来源 / 跳过记录**：`APPROVED (Review Round 1)` <!-- 或 HUMAN_SKIPPED (<YYYY-MM-DD>, 人类明示跳过理由) -->
 
 ---

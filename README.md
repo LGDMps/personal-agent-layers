@@ -42,8 +42,11 @@ flowchart LR
 | [`protocol/04-escalation-and-briefing.md`](protocol/04-escalation-and-briefing.md) | 简报停层、不得上浮的决策、禁止静默降级与核心决策口径 |
 | [`protocol/05-model-tiers-and-ops.md`](protocol/05-model-tiers-and-ops.md) | 平台无关配档原则、本地组件路由、可移植运营纪律与可选扩展 |
 | [`protocol/06-conformance-matrix.md`](protocol/06-conformance-matrix.md) | 规范要求 vs 平台强制能力对照表、绑定合规自查清单 |
-| [`templates/`](templates/L1/charter.md) | `L1` 基础文档模板与 7 类跨层交接物模板（见 [`templates/L1/`](templates/L1/charter.md) 与 [`templates/handoffs/`](templates/handoffs/mandate.md)） |
-| [`bindings/README.md`](bindings/README.md) | 平台绑定编写指南与能力缺口声明模板（含 [`tobs-pal-bots.md`](bindings/tobs-pal-bots.md) 参考实现） |
+| [`protocol/07-project-archive-layout.md`](protocol/07-project-archive-layout.md) | 项目侧标准 `.pal/` 工作区与档案布局规范（各平台共用） |
+| [`templates/`](templates/L1/charter.md) | `L1`/`L2a`/`L2b` 基础文档、审校指南与 7 类跨层交接物模板（见 [`templates/L1/`](templates/L1/charter.md) 与 [`templates/handoffs/`](templates/handoffs/mandate.md)） |
+| [`bindings/README.md`](bindings/README.md) | 平台绑定编写指南与能力缺口声明模板（含 [`tobs-pal-bots.md`](bindings/tobs-pal-bots.md) 与 [`ds-bot-pal-bots.md`](bindings/ds-bot-pal-bots.md)） |
+| [`DS-Bot-PAL-Bots/`](DS-Bot-PAL-Bots/README.md) | 官方参考实现子模块：DS-Bot（`v0.4.2+`）角色指令模板、`.pal/` 初始化脚本与 `pal-ops-dsbot` Skill |
+| [`Tobs-PAL-Bots/`](Tobs-PAL-Bots/README.md) | 官方参考实现子模块：Tobs 角色记忆仓模板、同步脚本与 `pal-ops-tobs` Skill |
 | [`docs/migration-v0.1-to-v0.2.md`](docs/migration-v0.1-to-v0.2.md) | `v0.1.x` 到 `v0.2.0` 的架构差异与迁移说明 |
 | [`CHANGELOG.md`](CHANGELOG.md) | 版本演进历史 |
 
@@ -51,8 +54,12 @@ flowchart LR
 
 ## 4. 快速开始
 
-- **理解协议**：依次阅读 [`protocol/00-overview-and-invariants.md`](protocol/00-overview-and-invariants.md) 至 [`protocol/06-conformance-matrix.md`](protocol/06-conformance-matrix.md)。
-- **在具体平台落地**：阅读 [`bindings/README.md`](bindings/README.md) 与参考案例 [`bindings/tobs-pal-bots.md`](bindings/tobs-pal-bots.md)，结合 [`templates/`](templates/L1/model-tiers.template.md) 完成目标平台绑定，并如实声明平台的硬拦截与软约定边界。
+- **克隆仓库（含两大平台样板子模块）**：
+  ```powershell
+  git clone --recurse-submodules https://github.com/LGDMps/personal-agent-layers.git
+  ```
+- **理解协议**：依次阅读 [`protocol/00-overview-and-invariants.md`](protocol/00-overview-and-invariants.md) 至 [`protocol/07-project-archive-layout.md`](protocol/07-project-archive-layout.md)。
+- **在具体平台落地**：参考 [`DS-Bot-PAL-Bots/`](DS-Bot-PAL-Bots/README.md) 或 [`Tobs-PAL-Bots/`](Tobs-PAL-Bots/README.md)，或阅读 [`bindings/README.md`](bindings/README.md) 完成目标平台绑定并如实声明硬拦截与软约定边界。
 
 ---
 

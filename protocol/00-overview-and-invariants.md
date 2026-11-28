@@ -88,3 +88,4 @@ PAL 协议内核**不是**：
 4. [`04-escalation-and-briefing.md`](04-escalation-and-briefing.md)：简报停层、不得上浮的决策、禁止静默降级与已拍板核心口径
 5. [`05-model-tiers-and-ops.md`](05-model-tiers-and-ops.md)：平台无关配档原则、本地组件路由、可移植运营纪律与可选扩展
 6. [`06-conformance-matrix.md`](06-conformance-matrix.md)：规范要求与平台强制能力对照表、绑定合规自查清单
+7. [`07-project-archive-layout.md`](07-project-archive-layout.md)：项目侧标准 `.pal/` 工作区与档案布局规范（跨平台通用接入标准）
