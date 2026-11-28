@@ -1,0 +1,6 @@
+[submodule "DS-Bot-PAL-Bots"]
+	path = DS-Bot-PAL-Bots
+	url = ../DS-Bot-PAL-Bots.git
+[submodule "Tobs-PAL-Bots"]
+	path = Tobs-PAL-Bots
+	url = ../Tobs-PAL-Bots.git
