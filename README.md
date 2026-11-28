@@ -2,7 +2,7 @@
 
 **PAL（Personal Agent Layers）** 是一套**平台无关**的单项目分层协作协议。它规定人类与四层智能体（`L1` / `L2a` / `L2b` / `L3`）之间的职责边界、七类标准交接物、可见范围、简报停层规则与升级门槛，使人类停留在**项目管理者**视角：对齐目标、底线与总预算，审阅条件、路线与结果，而不必充当层间信使，也不必审阅工艺细节。
 
-> **版本提示**：`v0.2.0` 起，本仓库升级为纯粹的**协议内核 + 标准模板 + 平台绑定参考**。旧版 `v0.1.1` 的 Skill 脚手架与声明式部署体系已归档保留在 Git 标签 `v0.1.1` 中，变更对照见 [`docs/migration-v0.1-to-v0.2.md`](docs/migration-v0.1-to-v0.2.md)。
+> **版本提示**：`v0.2.0` 起，本仓库升级为纯粹的**协议内核与标准模板（`framework/`）+ 平台参考实现子模块（`implementations/`）**。旧版 `v0.1.1` 的 Skill 脚手架与声明式部署体系已归档保留在 Git 标签 `v0.1.1` 中，变更对照见 [`docs/migration-v0.1-to-v0.2.md`](docs/migration-v0.1-to-v0.2.md)。
 
 ---
 
@@ -35,18 +35,18 @@ flowchart LR
 
 | 目录 / 文件 | 用途 |
 |---|---|
-| [`protocol/00-overview-and-invariants.md`](protocol/00-overview-and-invariants.md) | 定位、两类规范效力、六条不变量与标准术语表 |
-| [`protocol/01-roles-and-boundaries.md`](protocol/01-roles-and-boundaries.md) | 角色职责、硬禁止、单 `L2a` 调度多名 `L3`（切片）规则 |
-| [`protocol/02-artifacts-and-lifecycle.md`](protocol/02-artifacts-and-lifecycle.md) | 七类标准交接物、审校三态、状态机、切片四元组与熔断规则 |
-| [`protocol/03-visibility-and-handoff.md`](protocol/03-visibility-and-handoff.md) | 可见性矩阵、授权原则、禁止人传话、上下文隔离与档案归属 |
-| [`protocol/04-escalation-and-briefing.md`](protocol/04-escalation-and-briefing.md) | 简报停层、不得上浮的决策、禁止静默降级与核心决策口径 |
-| [`protocol/05-model-tiers-and-ops.md`](protocol/05-model-tiers-and-ops.md) | 平台无关配档原则、本地组件路由、可移植运营纪律与可选扩展 |
-| [`protocol/06-conformance-matrix.md`](protocol/06-conformance-matrix.md) | 规范要求 vs 平台强制能力对照表、绑定合规自查清单 |
-| [`protocol/07-project-archive-layout.md`](protocol/07-project-archive-layout.md) | 项目侧标准 `.pal/` 工作区与档案布局规范（各平台共用） |
-| [`templates/`](templates/L1/charter.md) | `L1`/`L2a`/`L2b` 基础文档、审校指南与 7 类跨层交接物模板（见 [`templates/L1/`](templates/L1/charter.md) 与 [`templates/handoffs/`](templates/handoffs/mandate.md)） |
-| [`bindings/README.md`](bindings/README.md) | 平台绑定编写指南与能力缺口声明模板（含 [`tobs-pal-bots.md`](bindings/tobs-pal-bots.md) 与 [`ds-bot-pal-bots.md`](bindings/ds-bot-pal-bots.md)） |
-| [`DS-Bot-PAL-Bots/`](DS-Bot-PAL-Bots/README.md) | 官方参考实现子模块：DS-Bot（`v0.4.2+`）角色指令模板、`.pal/` 初始化脚本与 `pal-ops-dsbot` Skill |
-| [`Tobs-PAL-Bots/`](Tobs-PAL-Bots/README.md) | 官方参考实现子模块：Tobs 角色记忆仓模板、同步脚本与 `pal-ops-tobs` Skill |
+| [`framework/protocol/00-overview-and-invariants.md`](framework/protocol/00-overview-and-invariants.md) | 定位、两类规范效力、六条不变量与标准术语表 |
+| [`framework/protocol/01-roles-and-boundaries.md`](framework/protocol/01-roles-and-boundaries.md) | 角色职责、硬禁止、单 `L2a` 调度多名 `L3`（切片）规则 |
+| [`framework/protocol/02-artifacts-and-lifecycle.md`](framework/protocol/02-artifacts-and-lifecycle.md) | 七类标准交接物、审校三态、状态机、切片四元组与熔断规则 |
+| [`framework/protocol/03-visibility-and-handoff.md`](framework/protocol/03-visibility-and-handoff.md) | 可见性矩阵、授权原则、禁止人传话、上下文隔离与档案归属 |
+| [`framework/protocol/04-escalation-and-briefing.md`](framework/protocol/04-escalation-and-briefing.md) | 简报停层、不得上浮的决策、禁止静默降级与核心决策口径 |
+| [`framework/protocol/05-model-tiers-and-ops.md`](framework/protocol/05-model-tiers-and-ops.md) | 平台无关配档原则、本地组件路由、可移植运营纪律与可选扩展 |
+| [`framework/protocol/06-conformance-matrix.md`](framework/protocol/06-conformance-matrix.md) | 规范要求 vs 平台强制能力对照表、绑定合规自查清单 |
+| [`framework/protocol/07-project-archive-layout.md`](framework/protocol/07-project-archive-layout.md) | 项目侧标准 `.pal/` 工作区与档案布局规范（各平台共用） |
+| [`framework/templates/`](framework/templates/L1/charter.md) | `L1`/`L2a`/`L2b` 基础文档、审校指南与 7 类跨层交接物模板 |
+| [`implementations/README.md`](implementations/README.md) | 平台实现与绑定编写指南（汇总各 Bot 产品的官方参考实现） |
+| [`implementations/DS-Bot-PAL-Bots/`](implementations/DS-Bot-PAL-Bots/README.md) | 官方参考实现子模块：DS-Bot（`v0.4.2+`）角色指令模板、`.pal/` 初始化脚本与 `pal-ops-dsbot` Skill |
+| [`implementations/Tobs-PAL-Bots/`](implementations/Tobs-PAL-Bots/README.md) | 官方参考实现子模块：Tobs 角色记忆仓模板、同步脚本与 `pal-ops-tobs` Skill |
 | [`docs/migration-v0.1-to-v0.2.md`](docs/migration-v0.1-to-v0.2.md) | `v0.1.x` 到 `v0.2.0` 的架构差异与迁移说明 |
 | [`CHANGELOG.md`](CHANGELOG.md) | 版本演进历史 |
 
@@ -54,12 +54,12 @@ flowchart LR
 
 ## 4. 快速开始
 
-- **克隆仓库（含两大平台样板子模块）**：
+- **克隆仓库（含各平台实现子模块）**：
   ```powershell
   git clone --recurse-submodules https://github.com/LGDMps/personal-agent-layers.git
   ```
-- **理解协议**：依次阅读 [`protocol/00-overview-and-invariants.md`](protocol/00-overview-and-invariants.md) 至 [`protocol/07-project-archive-layout.md`](protocol/07-project-archive-layout.md)。
-- **在具体平台落地**：参考 [`DS-Bot-PAL-Bots/`](DS-Bot-PAL-Bots/README.md) 或 [`Tobs-PAL-Bots/`](Tobs-PAL-Bots/README.md)，或阅读 [`bindings/README.md`](bindings/README.md) 完成目标平台绑定并如实声明硬拦截与软约定边界。
+- **理解协议**：依次阅读 [`framework/protocol/00-overview-and-invariants.md`](framework/protocol/00-overview-and-invariants.md) 至 [`framework/protocol/07-project-archive-layout.md`](framework/protocol/07-project-archive-layout.md)。
+- **在具体平台落地**：直接选用 [`implementations/DS-Bot-PAL-Bots/`](implementations/DS-Bot-PAL-Bots/README.md) 或 [`implementations/Tobs-PAL-Bots/`](implementations/Tobs-PAL-Bots/README.md)，或阅读 [`implementations/README.md`](implementations/README.md) 为新平台编写绑定。
 
 ---
 
