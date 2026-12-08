@@ -1,11 +1,2 @@
-# 项目章程演进历史 (`charter-changelog.md`)
-
-> **文档属性**：
-> - **归属层级**：`L1`（`charter.md` 的历史从属文件）
-> - **更新模式**：仅追加（Append-Only）。日常恢复上下文默认不加载，仅在合并章程增量或追溯历史时读取。
-
----
-
-| 日期 | 版本 | 关联任务 ID | 变更类型 (`ADDED`/`MODIFIED`/`REMOVED`) | 变更摘要 |
-|---|---|---|---|---|
-| `<YYYY-MM-DD>` | `v0.1.0` | `-` | `ADDED` | 初始化项目章程基线 |
+> **已弃用（Deprecated in `v0.3.0`）**
+> 本模板已迁至 [`../frame/charter-changelog.md`](../frame/charter-changelog.md)（归属各 PAL 架构的 `L_top`，不再写死 `L1`）。请使用新路径，本文件仅作迁移过渡保留。

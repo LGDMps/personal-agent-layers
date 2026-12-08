@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title">
+<title id="title">PAL v0.3.0 九类标准交接物及其流向</title>
+<rect width="960" height="620" fill="#fff7eb"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif" fill="#101e40">
+<rect width="10" height="80" fill="#dc492d"/>
+<text x="32" y="54" font-size="34" font-weight="700">九类标准交接物（PAL v0.3.0）</text>
+<text x="928" y="52" text-anchor="end" font-size="23" font-weight="700">PAL</text>
+<rect y="80" width="960" height="42" fill="#142446"/>
+<g fill="white" font-size="18"><text x="32" y="108">交接物</text><text x="175" y="108">协议名称</text><text x="365" y="108">流向</text><text x="548" y="108">主要内容</text></g>
+<g transform="translate(0 122)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">任务书</text><text x="175" y="35" font-family="monospace" font-size="18">mandate</text><text x="365" y="35" fill="#294e96" font-size="18">Lk → Lj (k&gt;j≥1)</text><text x="548" y="35" font-size="18">明确目标、验收标准和授权边界</text></g>
+<g transform="translate(0 176)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">草案</text><text x="175" y="35" font-family="monospace" font-size="18">draft-plan</text><text x="365" y="35" fill="#294e96" font-size="18">L1 内部</text><text x="548" y="35" font-size="18">核实证据，拟定方案和待审问题</text></g>
+<g transform="translate(0 230)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">审校请求</text><text x="175" y="35" font-family="monospace" font-size="18">review-request</text><text x="365" y="35" fill="#294e96" font-size="18">L1 → L1b</text><text x="548" y="35" font-size="18">提交草案全文、证据摘录和问题清单</text></g>
+<g transform="translate(0 284)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">审校意见</text><text x="175" y="35" font-family="monospace" font-size="18">review-notes</text><text x="365" y="35" fill="#294e96" font-size="18">L1b → L1</text><text x="548" y="35" font-size="18">给出三态结论，指出缺证与风险</text></g>
+<g transform="translate(0 338)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">变更契约</text><text x="175" y="35" font-family="monospace" font-size="18">spec</text><text x="365" y="35" fill="#294e96" font-size="18">L1 → L0 (变更)</text><text x="548" y="35" font-size="18">限定单切片读写白名单和验证方式</text></g>
+<g transform="translate(0 392)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">只读探查</text><text x="175" y="35" font-family="monospace" font-size="18">probe-spec</text><text x="365" y="35" fill="#294e96" font-size="18">合法高层 → L0 (只读)</text><text x="548" y="35" font-size="18">零副作用直调探查，免审不扰中间层</text></g>
+<g transform="translate(0 446)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">执行/探查报告</text><text x="175" y="35" font-family="monospace" font-size="18">report</text><text x="365" y="35" fill="#294e96" font-size="18">L0 → 调用层</text><text x="548" y="35" font-size="18">交回改动清单、真实输出与退出码</text></g>
+<g transform="translate(0 500)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">结项简报</text><text x="175" y="35" font-family="monospace" font-size="18">briefing</text><text x="365" y="35" fill="#294e96" font-size="18">Lj → Lk (k&gt;j≥1)</text><text x="548" y="35" font-size="18">停层汇报路线可行性与目标达成</text></g>
+<g transform="translate(0 554)"><path d="M32 53H928" stroke="#d5cdbf"/><text x="32" y="35" font-size="21" font-weight="700">状态同步通告</text><text x="175" y="35" font-family="monospace" font-size="18">sync-notice</text><text x="365" y="35" fill="#294e96" font-size="18">被直连层 → 直接上游</text><text x="548" y="35" font-size="18">人类直连变更后的只读增量台账同步</text></g>
+</g></svg>
