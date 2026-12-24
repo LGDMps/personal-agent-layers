@@ -4,3 +4,6 @@
 [submodule "Tobs-PAL-Bots"]
 	path = implementations/Tobs-PAL-Bots
 	url = ../Tobs-PAL-Bots.git
+[submodule "DS-Bot-Orca-PAL-Bots"]
+	path = implementations/DS-Bot-Orca-PAL-Bots
+	url = ../DS-Bot-Orca-PAL-Bots.git

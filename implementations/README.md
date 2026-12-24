@@ -38,5 +38,6 @@
 
 > **版本对齐说明**：本仓库协议内核已升级至 **`v0.3.0`**（自底向上 `L0` 锚定、弹性层级与 PAL 架构耦合/分解）。其中 [`DS-Bot-PAL-Bots/`](DS-Bot-PAL-Bots/README.md) 已同步升级至 **`v0.3.0`**；[`Tobs-PAL-Bots/`](Tobs-PAL-Bots/README.md) 目前仍基于 **`v0.2.0`**（固定 `L1/L2a/L2b/L3`）编写，将在后续版本中按 `v0.3.0` 协议内核同步演进。
 
-- [`DS-Bot-PAL-Bots/`](DS-Bot-PAL-Bots/README.md)：基于 DS-Bot（`v0.4.2+`）的参考实现（绑定说明见 [`FRAMEWORK-BINDING.md`](DS-Bot-PAL-Bots/FRAMEWORK-BINDING.md)，`Chief` 运维 Skill 见 [`pal-ops-dsbot`](DS-Bot-PAL-Bots/skills/pal-ops-dsbot/SKILL.md)）。
+- [`DS-Bot-PAL-Bots/`](DS-Bot-PAL-Bots/README.md)：基于 DS-Bot（`v0.4.7+`）的参考实现（绑定说明见 [`FRAMEWORK-BINDING.md`](DS-Bot-PAL-Bots/FRAMEWORK-BINDING.md)，`Chief` 运维 Skill 见 [`pal-ops-dsbot`](DS-Bot-PAL-Bots/skills/pal-ops-dsbot/SKILL.md)）。
+- [`DS-Bot-Orca-PAL-Bots/`](DS-Bot-Orca-PAL-Bots/README.md)：**DS-Bot（`L2`/可选 `L3`）+ Orca（`L1`/Worktree `L0`/盲审 `L1b`）** 跨 Harness 异构协作参考实现（绑定说明见 [`FRAMEWORK-BINDING.md`](DS-Bot-Orca-PAL-Bots/FRAMEWORK-BINDING.md)，实验手册见 [`experiment-mvp-walkthrough.md`](DS-Bot-Orca-PAL-Bots/docs/experiment-mvp-walkthrough.md)）。
 - [`Tobs-PAL-Bots/`](Tobs-PAL-Bots/README.md)：基于 Tobs（PersonaBot 插件层）的参考实现（绑定与设计说明见 [`FRAMEWORK.md`](Tobs-PAL-Bots/FRAMEWORK.md)，`Tob` 运维 Skill 见 [`pal-ops-tobs`](Tobs-PAL-Bots/skills/pal-ops-tobs/SKILL.md)）。
